@@ -27,7 +27,7 @@ updates:
       - "dependencies"
       - "github-actions"
   - package-ecosystem: "docker"
-    target-branch: "v8.4"
+    target-branch: "v8.5"
     directory: "/"
     schedule:
       interval: "weekly"
@@ -41,7 +41,7 @@ updates:
       - "dependencies"
       - "php"
   - package-ecosystem: "github-actions"
-    target-branch: "v8.4"
+    target-branch: "v8.5"
     directory: "/"
     schedule:
       interval: "weekly"
@@ -50,7 +50,7 @@ updates:
       - "dependencies"
       - "github-actions"
   - package-ecosystem: "docker"
-    target-branch: "v8.3"
+    target-branch: "v8.4"
     directory: "/"
     schedule:
       interval: "weekly"
@@ -64,7 +64,7 @@ updates:
       - "dependencies"
       - "php"
   - package-ecosystem: "github-actions"
-    target-branch: "v8.3"
+    target-branch: "v8.4"
     directory: "/"
     schedule:
       interval: "weekly"
