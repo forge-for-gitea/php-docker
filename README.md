@@ -19,13 +19,15 @@ Tools:
 - [**PIE**](https://github.com/php/pie) (PHP Installer for Extensions)
 
 Core Extensions:
-- [**opcache**](https://www.php.net/manual/en/book.opcache.php)
 - [**curl**](https://www.php.net/manual/en/book.curl.php)
-
-Pecl Extensions:
-- [**pecl/zip**](https://pecl.php.net/package/zip)
+- [**zip**](https://www.php.net/manual/en/book.zip.php)
 
 ## Usage
+
+running php 8.6
+```shell
+docker run -it --rm forgeforgitea/php:8.6 -v
+```
 
 running php 8.5
 ```shell
@@ -37,24 +39,19 @@ running php 8.4
 docker run -it --rm forgeforgitea/php:8.4 -v
 ```
 
-running php 8.3
-```shell
-docker run -it --rm forgeforgitea/php:8.3 -v
-```
-
 running pie
 ```shell
-docker run -it --rm forgeforgitea/php:8.5 pie -v
+docker run -it --rm forgeforgitea/php:8.6 pie -v
 ```
 
 installing extension
 ```shell
-docker run -it --rm forgeforgitea/php:8.5 pie install pecl/pcov
+docker run -it --rm forgeforgitea/php:8.6 pie install pecl/pcov
 ```
 
 running composer
 ```shell
-docker run -it --rm forgeforgitea/php:8.5 composer -v
+docker run -it --rm forgeforgitea/php:8.6 composer -v
 ```
 
 ## Development

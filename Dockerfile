@@ -1,20 +1,13 @@
 FROM ghcr.io/php/pie:1.6.1-bin AS pie
 FROM composer:2.11.2 AS composer
-FROM php:8.5.13-fpm-alpine
+FROM php:8.6.0-fpm-alpine
 
 RUN apk update
 RUN apk add --no-cache curl curl-dev zip unzip $PHPIZE_DEPS
 
 RUN apk add --no-cache libzip-dev \
-    && docker-php-ext-install curl
-
-# RUN docker-php-ext-install opcache
-
-# RUN apk add --no-cache libzip-dev \
-#     && docker-php-ext-configure zip \
-#     && docker-php-ext-install zip
+    && docker-php-ext-install curl \
+    && docker-php-ext-install -j$(nproc) zip
 
 COPY --from=pie /pie /usr/bin/pie
 COPY --from=composer /usr/bin/composer /usr/local/bin/composer
-
-RUN pie install pecl/zip
