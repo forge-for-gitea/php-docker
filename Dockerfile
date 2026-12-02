@@ -1,5 +1,5 @@
 FROM ghcr.io/php/pie:1.6.1-bin AS pie
-FROM composer:2.11.2 AS composer
+FROM composer:2.11.3 AS composer
 FROM php:8.6.0-fpm-alpine
 
 RUN apk update
