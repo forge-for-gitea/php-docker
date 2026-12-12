@@ -1,7 +1,7 @@
 name: release
 
 on:
-  pull_request_target:
+  pull_request:
     types:
       - closed
     branches:
@@ -13,6 +13,9 @@ on:
       - .gitea/**
       - docs
       - README.md
+
+permissions:
+  contents: read
 
 env:
   BRANCH: ${{ github.event.pull_request.base.ref }}
