@@ -1,13 +1,16 @@
 name: release
 
 on:
-  pull_request_target:
+  pull_request:
     types:
       - closed
     branches:
       - main
       - master
       - v*.*
+
+permissions:
+  contents: read
 
 env:
   BRANCH: ${{ github.event.pull_request.base.ref }}
